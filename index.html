@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículum — Nombre Apellido</title>
+  <style>
+    :root{
+      --accent:#2b6fb3;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, var(--bg), #ffffff);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+      line-height:1.45;
+    }
+    .container{
+      width:100%;
+      max-width:900px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 6px 30px rgba(16,24,40,0.08);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 260px 1fr;
+      gap:0;
+    }
+    header{
+      padding:28px;
+      background:linear-gradient(180deg,var(--accent), #1f5f98);
+      color:#fff;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:14px;
+      text-align:center;
+    }
+    .photo{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      background:rgba(255,255,255,0.15);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:28px;
+      color:#fff;
+      overflow:hidden;
+    }
+    header h1{margin:0;font-size:20px;letter-spacing:0.2px}
+    header p{margin:0;font-size:13px;opacity:0.95}
+    nav.contact{
+      padding:20px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+    nav.contact .item{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      color:var(--muted);
+      font-size:14px;
+    }
+    main{
+      padding:28px;
+    }
+    .section{
+      margin-bottom:18px;
+    }
+    .section h2{
+      font-size:15px;
+      margin:0 0 12px 0;
+      color:#0b1320;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .summary{
+      background:linear-gradient(90deg, rgba(43,111,179,0.06), rgba(43,111,179,0.03));
+      padding:14px;
+      border-radius:10px;
+      color:#0b1320;
+      font-size:14px;
+    }
+    .list-item{
+      margin-bottom:12px;
+    }
+    .job-title{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:start;
+    }
+    .job-title h3{margin:0;font-size:14px}
+    .job-meta{font-size:13px;color:var(--muted)}
+    ul.skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      list-style:none;
+      padding:0;margin:0;
+    }
+    ul.skills li{
+      background:rgba(43,111,179,0.08);
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+    }
+    .education-item, .project-item{
+      margin-bottom:12px;
+    }
+    footer{
+      padding:18px 28px;
+      font-size:13px;
+      color:var(--muted);
+      border-top:1px solid rgba(15,23,42,0.04);
+      grid-column:1 / -1;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    /* Responsive */
+    @media (max-width:800px){
+      .container{grid-template-columns:1fr; padding:0}
+      header{flex-direction:row; align-items:center; text-align:left; padding:18px}
+      header p{font-size:13px}
+      nav.contact{flex-direction:row; gap:16px; flex-wrap:wrap; padding:12px 18px}
+      main{padding:18px}
+      footer{flex-direction:column; gap:8px; align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document">
+    <!-- Left column -->
+    <div>
+      <header>
+        <div class="photo" aria-hidden="true">SA</div>
+        <div>
+          <h1>Nombre Apellido</h1>
+          <p>Desarrollador(a) / Analista / Ingeniero(a) en Sistemas</p>
+        </div>
+      </header>
+
+      <nav class="contact" aria-label="Contacto">
+        <div class="item"><strong>Email:</strong>&nbsp;<span style="color:#0b1320">nombre.apellido@email.com</span></div>
+        <div class="item"><strong>Teléfono:</strong>&nbsp;<span style="color:#0b1320">+52 1 55 1234 5678</span></div>
+        <div class="item"><strong>Ubicación:</strong>&nbsp;<span style="color:#0b1320">Ciudad, Estado, México</span></div>
+        <div class="item"><strong>LinkedIn:</strong>&nbsp;<a href="#" style="color:var(--accent); text-decoration:none">linkedin.com/in/usuario</a></div>
+        <div class="item"><strong>GitHub:</strong>&nbsp;<a href="#" style="color:var(--accent); text-decoration:none">github.com/usuario</a></div>
+      </nav>
+    </div>
+
+    <!-- Right column / main -->
+    <main>
+      <section class="section summary" aria-labelledby="resumen-title">
+        <h2 id="resumen-title">Perfil profesional</h2>
+        <p>
+          Ingeniero en Sistemas Computacionales con experiencia en desarrollo de aplicaciones web y móviles, análisis de datos y gestión de proyectos. Proactivo(a), con habilidades para trabajar en equipo, resolver problemas y adaptarme a tecnologías nuevas. Busco oportunidades para aplicar mis conocimientos en proyectos reales y seguir aprendiendo.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="experiencia-title">
+        <h2 id="experiencia-title">Experiencia profesional</h2>
+
+        <div class="list-item">
+          <div class="job-title">
+            <h3>Desarrollador(a) Full Stack — Empresa Ejemplo</h3>
+            <div class="job-meta">Ene 2023 — Presente</div>
+          </div>
+          <div class="job-meta">Ciudad, País</div>
+          <p style="margin-top:8px;margin-bottom:0;color:var(--muted);font-size:14px">
+            Desarrollo de aplicaciones web con Java, Spring Boot y React. Implementé APIs REST, optimicé consultas a base de datos y participé en el diseño de arquitectura. Colaboré en metodologías ágiles (Scrum).
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="job-title">
+            <h3>Practicante en Desarrollo — Otra Empresa</h3>
+            <div class="job-meta">Jun 2022 — Dic 2022</div>
+          </div>
+          <div class="job-meta">Ciudad, País</div>
+          <p style="margin-top:8px;margin-bottom:0;color:var(--muted);font-size:14px">
+            Soporte a proyectos internos, creación de scripts para automatización, pruebas unitarias y documentación técnica.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="educacion-title">
+        <h2 id="educacion-title">Formación académica</h2>
+
+        <div class="education-item">
+          <strong>TecNM — Ingeniería en Sistemas Computacionales</strong>
+          <div class="job-meta">2019 — 2024 (en curso / egresado)</div>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px">Cursos relevantes: Estructuras de datos, Bases de datos, Ingeniería de software, Redes.</div>
+        </div>
+
+        <div class="education-item">
+          <strong>Certificación / Curso:</strong>
+          <div class="job-meta">Curso de Desarrollo Web — Plataforma X</div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="habilidades-title">
+        <h2 id="habilidades-title">Habilidades</h2>
+        <ul class="skills" aria-hidden="false">
+          <li>Java</li>
+          <li>JavaScript</li>
+          <li>HTML &amp; CSS</li>
+          <li>React</li>
+          <li>Spring Boot</li>
+          <li>SQL</li>
+          <li>Git</li>
+          <li>Metodologías ágiles</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="proyectos-title">
+        <h2 id="proyectos-title">Proyectos destacados</h2>
+
+        <div class="project-item">
+          <strong>App "NombreApp"</strong> — Aplicación móvil para registro y visualización de datos; creada con Android Studio y Firebase. (Enlace: <a href="#" style="color:var(--accent)">github.com/usuario/nombreapp</a>)
+          <div class="job-meta">Rol: Desarrollador principal</div>
+        </div>
+
+        <div class="project-item">
+          <strong>Sistema de ventas</strong> — Sistema de escritorio en Java para gestión de inventarios y ventas; manejo de archivos `.txt` y exportes en CSV.
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="idiomas-title">
+        <h2 id="idiomas-title">Idiomas</h2>
+        <div style="color:var(--muted)">
+          Español — Nativo · Inglés — Intermedio (B1/B2) · Portugués — Básico
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="intereses-title">
+        <h2 id="intereses-title">Intereses</h2>
+        <div style="color:var(--muted)">Inteligencia artificial, desarrollo de videojuegos, código abierto, emprendimiento tecnológico.</div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Currículum generado — Nombre Apellido</div>
+      <div style="color:var(--muted)">Última actualización: <strong>20 Nov 2025</strong></div>
+    </footer>
+  </div>
+</body>
+</html>
+
